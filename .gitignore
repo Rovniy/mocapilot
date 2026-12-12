@@ -1,0 +1,9 @@
+# local data: projects, videos, API key (data/config.json)
+data/
+# MediaPipe model weights are downloaded on first start
+models/
+*.part
+*.tmp
+# web toolchain (only needed to rebuild app/)
+node_modules/
+web/public/mediapipe/

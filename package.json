@@ -1,0 +1,15 @@
+{
+  "name": "mocapilot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Видео с телефона → FBX-анимация на скелете Mixamo для Unity",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/mocapilot.mjs",
+    "build": "npm --prefix web run build",
+    "test": "npm --prefix web test",
+    "dev": "npm --prefix web run dev"
+  }
+}
