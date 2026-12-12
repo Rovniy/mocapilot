@@ -7,3 +7,4 @@ models/
 # web toolchain (only needed to rebuild app/)
 node_modules/
 web/public/mediapipe/
+.idea
